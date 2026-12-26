@@ -1,0 +1,8 @@
+{
+  "name": "model-pulse-runtime",
+  "private": true,
+  "dependencies": {
+    "lmfpd": "0.0.1798136798414",
+    "lmfpd-sdk": "0.4.0"
+  }
+}

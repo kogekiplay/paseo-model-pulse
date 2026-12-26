@@ -1,0 +1,17 @@
+{
+  "id": "model-pulse",
+  "name": "Model Pulse",
+  "description": "Uses independent samples and host-side scoring to compare model fingerprints and track capability under the same configuration.",
+  "icon": "assets/icon.png",
+  "media": ["assets/preview-en.png", "assets/panel-en.png"],
+  "translations": {
+    "zh-CN": {
+      "name": "Model Pulse",
+      "description": "使用独立样本在主机上评分，比较模型指纹并追踪同配置下的能力趋势。",
+      "media": ["assets/preview-zh-CN.png", "assets/panel-zh-CN.png"]
+    }
+  },
+  "requirements": {
+    "paseo": ">=0.22.4"
+  }
+}
